@@ -5,3 +5,6 @@ import './styles.css';
 import App from './App';
 
 createRoot(document.getElementById('root')!).render(<App />);
+
+// ?show runs the guided one-minute show.
+if (new URLSearchParams(location.search).has('show')) void import('./tour').then((t) => t.mount().offer());
