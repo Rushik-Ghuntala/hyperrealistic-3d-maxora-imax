@@ -6,7 +6,9 @@ function seo(site: string): Plugin {
   return {
     name: 'seo',
     transformIndexHtml: (html) => ({
-      html: html.replaceAll('%SITE%', site || '.'),
+      html: html
+        .replaceAll('%SITE%', site || '.')
+        .replace('"@type": "WebApplication",', (m) => (site ? `${m}\n        "url": "${site}/",\n        "image": "${site}/share.jpg",` : m)),
       tags: site ? [
         { tag: 'link', attrs: { rel: 'canonical', href: `${site}/` }, injectTo: 'head' },
         { tag: 'meta', attrs: { property: 'og:url', content: `${site}/` }, injectTo: 'head' },
