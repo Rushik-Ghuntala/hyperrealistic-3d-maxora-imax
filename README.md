@@ -16,6 +16,16 @@ A hyperrealistic 3D cinema that runs in the browser. Walk around the hall, see t
 
 </div>
 
+## Watch the demo
+
+One minute, with sound: dragging in 3D, every view, all four films, and booking a seat.
+
+<div align="center">
+
+<a href="docs/demo.mp4"><img src="docs/demo.jpg" width="760" alt="Play the one-minute MAXORA IMAX demo video" /></a>
+
+</div>
+
 ## Why
 
 A normal seat map is a grid of boxes. It can't tell you that the screen is too close, or that someone's head will be in the way. MAXORA IMAX lets you look before you choose, and measures the view from every seat.
